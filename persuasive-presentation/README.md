@@ -9,6 +9,8 @@ Your task: take a clear position on a future-of-work issue and persuade your aud
 
 You will present **in a small group, in a reserved classroom, on Tuesday, November 24**, not in front of the whole class. Every presentation is video recorded for assessment. Submit your video link in the **[Video Submission spreadsheet](https://docs.google.com/spreadsheets/d/1BiIh7PDEzCig7WB3oY82YCdFNG2SbAZcCCUVa2svCuo/edit?gid=29920142#gid=29920142)** by midnight (23:59) on Tuesday, November 24.
 
+**How you will be scored:** open the **[Scoring Sheet](https://thefutureofwork.github.io/EAP100/persuasive-speech-scoring-sheet.html)** to see the 100-point breakdown, and use it to score yourself after a timed rehearsal.
+
 ## 1. What you need to do
 
 - Make one specific, arguable claim about the future of work. A reasonable person should be able to disagree with it.
@@ -217,6 +219,6 @@ Presenter's response: The change I will make is ________________________________
 
 ### What your instructor will assess
 
-Claim and reasoning; effective evidence; ethical persuasive appeals; a fair counterargument and response; organization and signposting; clear, accurate, audience-appropriate language; engaging delivery; useful slides; and responses to questions. This checklist is a preparation tool, not a replacement for the full assessment rubric.
+Claim and reasoning; effective evidence; ethical persuasive appeals; a fair counterargument and response; organization and signposting; clear, accurate, audience-appropriate language; engaging delivery; useful slides; and responses to questions. This checklist is a preparation tool, not a replacement for the full assessment rubric. See exactly how each criterion is scored on the **[Scoring Sheet](https://thefutureofwork.github.io/EAP100/persuasive-speech-scoring-sheet.html)**.
 
 Your video is for assessment only, not a portfolio artifact. Your outline and reflection may go in your Student Folder on the course Google Drive.
