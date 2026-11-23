@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EAP 100 Persuasive Presentation: Scoring Sheet</title>
+<style>
+:root{--ink:#17191d;--ink2:#4a4e56;--ink3:#787d86;--paper:#fbfaf6;--rule:#d9d6cc;--red:#a81004;--blue:#22357a;--go:#1f6b4a;--gobg:#eaf3ee;--amber:#f2a81d;--amberbg:#fdf3df}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:900px;margin:auto;padding:30px 20px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:16px}
+.k{font:700 12px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.05;margin:8px 0 4px;letter-spacing:-.03em}
+h2{font-size:1.15rem;margin:0}
+.sub{margin:4px 0 0;color:var(--ink2)}
+.task{background:var(--amberbg);border-left:4px solid var(--amber);border-radius:4px;padding:12px 16px;margin:16px 0 0}
+.task p{margin:0}.task p+p{margin-top:6px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0 4px}
+.meta label,.lbl{font:700 11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);display:flex;flex-direction:column;gap:4px}
+input[type=text],input[type=number],textarea{font:inherit;font-size:15px;border:1px solid var(--rule);background:#fff;padding:7px 9px;border-radius:3px;width:100%;color:var(--ink)}
+textarea{min-height:64px;resize:vertical}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;min-height:40px;background:var(--ink);color:#fff;padding:8px 13px;font:700 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.04em;border:1px solid var(--ink);cursor:pointer;border-radius:3px;text-decoration:none}
+.btn.alt{background:#fff;color:var(--ink)}
+.hint{font-size:15px;color:var(--ink2);margin:14px 0 0}
+h3{font:700 12px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:30px 0 10px}
+.crit{background:#fff;border:1px solid var(--rule);border-radius:5px;margin:10px 0;display:grid;grid-template-columns:1fr 132px;overflow:hidden;break-inside:avoid-page}
+.crit .body{padding:12px 16px}
+.crit .n{font:700 13px ui-monospace,monospace;color:var(--red);margin-right:8px}
+.crit p{margin:6px 0 0;color:var(--ink2)}
+.crit .sc{background:#f4f2ec;border-left:1px solid var(--rule);padding:12px;display:flex;flex-direction:column;justify-content:center;gap:4px;text-align:center}
+.crit .sc .of{font:700 11px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.crit .sc input{text-align:center;font-weight:700;font-size:18px}
+.crit .sc input.bad{border-color:var(--red);background:#fdecea}
+.crit.big .sc{background:var(--gobg)}
+.total{background:#fff;border:2px solid var(--ink);border-radius:5px;padding:14px 16px;margin-top:14px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline}
+.total .big{font-size:2rem;font-weight:800;letter-spacing:-.02em}
+.total .lab{font:700 11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);display:block}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--rule);font-size:15px}
+th,td{border:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f4f2ec;font:700 12px ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+.chk{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--rule);border-radius:5px}
+.chk li{border-top:1px solid #eeebe4;padding:8px 16px}
+.chk li:first-child{border-top:0}
+.chk label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.chk input{width:18px;height:18px;margin-top:3px;flex-shrink:0}
+.chk li:has(input:checked) label{color:var(--go)}
+.note{font-size:15px;color:var(--ink2);margin:8px 0 0}
+.remember{background:var(--gobg);border-left:4px solid var(--go);border-radius:4px;padding:12px 16px;margin-top:18px}
+.fb{background:#fff;border:2px solid var(--ink);border-radius:5px;padding:16px;display:grid;gap:12px}
+.fb .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+a{color:var(--blue)}
+:where(a,button,input,textarea,label):focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (max-width:560px){.crit{grid-template-columns:1fr}.crit .sc{border-left:0;border-top:1px solid var(--rule);flex-direction:row;align-items:center;justify-content:space-between}.crit .sc input{max-width:90px}}
+@media print{.no-print{display:none!important}body{background:#fff;font-size:12px}main{padding:0;max-width:none}h1{font-size:22pt}h3{margin:14px 0 6px}.crit{margin:5px 0}.crit .body{padding:6px 10px}.crit .sc{padding:6px}input[type=text],input[type=number],textarea{border:0;border-bottom:1px solid #999;border-radius:0;padding:2px 0;background:transparent}textarea{min-height:44px}.task,.remember{padding:8px 12px}table{font-size:11px}th,td{padding:4px 6px}.fb{break-inside:avoid-page}}
+</style>
+</head>
+<body>
+<main id="main-content">
+<header>
+<div class="k">NYU Shanghai &middot; English for Academic Purposes &middot; Fall 2026</div>
+<h1>Persuasive Presentation: Scoring Sheet</h1>
+<p class="sub">EAP 100: Future Focused &middot; Tuesday, November 24 &middot; 100 points, worth 20% of your course grade</p>
+<div class="task">
+<p><b>Your task:</b> Persuade a named audience to take action on a future-of-work issue. Speak for <b>4 to 5 minutes</b>, then answer at least one question.</p>
+</div>
+<div class="meta">
+<label>Name<input type="text" autocomplete="off"></label>
+<label>Section<input type="text" placeholder="9:45 / 11:15 / 2:15" autocomplete="off"></label>
+<label>Date<input type="text" value="Tue Nov 24" autocomplete="off"></label>
+<label>Speech time<input type="text" placeholder="e.g. 4:35" autocomplete="off"></label>
+</div>
+<div class="bar no-print">
+<button type="button" class="btn" onclick="window.print()">Print / PDF</button>
+<button type="button" class="btn alt" id="reset">Clear</button>
+<a class="btn alt" href="index.html#week12">Back to Week 12</a>
+<a class="btn alt" href="persuasive-presentation/">Student Guide</a>
+</div>
+<p class="hint no-print">Use this sheet to score yourself after a timed rehearsal. Your instructor uses the same criteria. Type a score in each box and the total adds up for you.</p>
+</header>
+
+<h3>How your presentation will be scored</h3>
+<div id="crits"></div>
+<div class="total" aria-live="polite">
+<div><span class="lab">Total</span><span class="big" id="tot">&ndash;</span> <span>/ 100</span></div>
+<div><span class="lab">Contribution to your course grade</span><span class="big" id="tw">&ndash;</span> <span>/ 20</span></div>
+</div>
+
+<h3>What the score bands mean</h3>
+<div class="tw"><table>
+<thead><tr><th>Level</th><th>Out of 20</th><th>Out of 10</th><th>Out of 5</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><b>Excellent</b></td><td class="num">18 to 20</td><td class="num">9 to 10</td><td class="num">5</td><td>Clear, convincing, and consistently effective</td></tr>
+<tr><td><b>Strong</b></td><td class="num">16 to 17</td><td class="num">8</td><td class="num">4</td><td>Mostly effective, with a few gaps</td></tr>
+<tr><td><b>Developing</b></td><td class="num">14 to 15</td><td class="num">7</td><td class="num">3.5</td><td>Partly effective, but needs more explanation or consistency</td></tr>
+<tr><td><b>Needs work</b></td><td class="num">0 to 13</td><td class="num">0 to 6</td><td class="num">0 to 3</td><td>Important elements are missing, unclear, or not yet effective</td></tr>
+</tbody></table></div>
+
+<h3>Before you submit</h3>
+<p class="note">These are submission checks, not extra scoring categories.</p>
+<ul class="chk" id="chk"></ul>
+
+<div class="remember"><b>Remember:</b> you are assessed on how clearly you communicate, not on having a particular accent or appearing completely free of nerves.</div>
+
+<h3>Instructor feedback</h3>
+<section class="fb" aria-label="Instructor feedback">
+<label class="lbl">What worked well<textarea></textarea></label>
+<label class="lbl">Your most useful next step<textarea></textarea></label>
+<div class="row">
+<label class="lbl">Final score (/ 100)<input type="text" autocomplete="off"></label>
+<label class="lbl">Contribution to course grade (/ 20)<input type="text" autocomplete="off"></label>
+</div>
+</section>
+</main>
+<script>
+var C=[
+["Claim, reasons, and recommendations",20,"I clearly explain <b>who should do what and why</b>. My reasons support my position. I recommend specific, realistic actions."],
+["Evidence and sources",20,"I use <b>3 credible sources</b>, including at least one primary source, one secondary source, and one course source. I explain how the evidence supports my argument, name sources aloud, and provide APA references."],
+["Counterargument and response",10,"I explain a strong objection fairly, then answer it with evidence or reasoning."],
+["Persuasive appeals",10,"I use <b>ethos, pathos, or logos</b> effectively and honestly: credibility, relevant values or emotions, or logical reasoning. I do not need to use all three."],
+["Organization and signposting",10,"My opening introduces my claim. My ideas follow a logical order. Signposts guide listeners, and my conclusion includes a clear call to action."],
+["Clear language",10,"My language is understandable and appropriate for my audience. I use key vocabulary accurately. Errors do not prevent listeners from understanding my ideas."],
+["Delivery and engagement",10,"I speak audibly, use a manageable pace, and emphasize important ideas. I connect with listeners and use notes for support instead of reading a script throughout."],
+["Helpful slides",5,"I use <b>3 to 4 readable content slides</b> that help explain my argument, not repeat my script. I include short source citations and a separate APA references slide."],
+["Answering questions",5,"I answer at least one question directly and explain my thinking. I can acknowledge uncertainty or a limitation instead of inventing an answer."]
+];
+var K=[
+"My speech lasts <b>4 to 5 minutes</b>, excluding Q&amp;A.",
+"My outline, slides, and APA reference list are uploaded <b>before my section starts on Tuesday, November 24</b>.",
+"My outline uses key points and cue words, not a full script.",
+"If I used AI, I included the required <b>AI Use Statement slide after my references</b>.",
+"Two people in my group will record my presentation, including Q&amp;A.",
+"My working video link is in the <a href='https://docs.google.com/spreadsheets/d/1BiIh7PDEzCig7WB3oY82YCdFNG2SbAZcCCUVa2svCuo/edit?gid=29920142#gid=29920142' target='_blank' rel='noopener'>Video Submission spreadsheet</a> by <b>23:59 on November 24</b>."
+];
+var h="";
+C.forEach(function(c,i){h+='<section class="crit'+(c[1]==20?' big':'')+'"><div class="body"><h2><span class="n">'+(i+1)+'</span>'+c[0]+'</h2><p>'+c[2]+'</p></div><div class="sc"><label class="of" for="s'+i+'">Score / '+c[1]+'</label><input type="number" id="s'+i+'" min="0" max="'+c[1]+'" step="0.5" inputmode="decimal" data-max="'+c[1]+'"></div></section>'});
+document.getElementById("crits").innerHTML=h;
+document.getElementById("chk").innerHTML=K.map(function(t,i){return'<li><label><input type="checkbox" id="k'+i+'"><span>'+t+'</span></label></li>'}).join("");
+function calc(){var t=0,any=false;document.querySelectorAll(".crit input").forEach(function(x){var v=parseFloat(x.value),m=+x.dataset.max;var bad=x.value!==""&&(isNaN(v)||v<0||v>m);x.classList.toggle("bad",bad);if(x.value!==""&&!bad){t+=v;any=true}});
+document.getElementById("tot").textContent=any?(Math.round(t*10)/10):"\u2013";document.getElementById("tw").textContent=any?(Math.round(t/5*100)/100):"\u2013"}
+document.addEventListener("input",function(e){if(e.target.closest(".crit"))calc()});
+document.getElementById("reset").addEventListener("click",function(){if(!confirm("Clear everything?"))return;document.querySelectorAll("input[type=checkbox]").forEach(function(x){x.checked=false});document.querySelectorAll("input[type=text],input[type=number],textarea").forEach(function(x){x.value=x.defaultValue||""});calc();window.scrollTo(0,0)});
+</script>
+</body>
+</html>
